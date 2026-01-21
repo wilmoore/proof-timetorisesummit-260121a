@@ -1,0 +1,49 @@
+{
+  "name": "proof-timetorisesummit-260121a",
+  "sourceUrl": "https://timetorisesummit.com",
+  "sourceTitle": "Time to Rise Summit 2026 | Join Tony Robbins for Transformation",
+  "category": "events",
+  "createdAt": "2026-01-21T13:00:00Z",
+  "techStack": {
+    "framework": "React 19",
+    "build": "Vite 7",
+    "styling": "Tailwind CSS v4",
+    "animation": "Framer Motion",
+    "language": "TypeScript"
+  },
+  "sections": [
+    "Header",
+    "Hero",
+    "MediaLogos",
+    "CelebrityTestimonials",
+    "BenefitsSection",
+    "CTABanner",
+    "StepIntoLife",
+    "RiseUpSection",
+    "UserTestimonials",
+    "WhatYoullExperience",
+    "WhyFree",
+    "YourNextLevel",
+    "FinalCTA",
+    "Footer"
+  ],
+  "parity": {
+    "contentPreserved": true,
+    "ctasIntact": true,
+    "seoPreserved": true,
+    "sectionsMatched": 14
+  },
+  "elevations": [
+    "Inter font family (Google Fonts)",
+    "Framer Motion scroll animations",
+    "Hover effects on CTAs",
+    "Staggered list animations",
+    "Semantic HTML structure"
+  ],
+  "evidence": {
+    "desktop": "public/evidence/proof-desktop.png",
+    "mobile": "public/evidence/proof-mobile.png",
+    "sourceReference": "public/evidence/source-desktop.png",
+    "index": "public/evidence/index.html"
+  }
+}

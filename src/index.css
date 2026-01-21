@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* Time to Rise Summit - Design Tokens */
+@theme {
+  --color-primary: #E9F733;
+  --color-secondary: #066381;
+  --color-accent: #56b3d1;
+  --color-dark: #231f20;
+  --color-light-cyan: #BCE4E9;
+
+  --font-display: "Suisse Intl", system-ui, sans-serif;
+  --font-body: "Suisse Intl", system-ui, sans-serif;
+}
+
+/* Base Styles */
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--color-dark);
+  background-color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Utility for yellow-green gradient text effect */
+.text-gradient-primary {
+  background: linear-gradient(135deg, #E9F733 0%, #56b3d1 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
